@@ -1,0 +1,23 @@
+{
+ "encoder_type": "st",
+ "encoder_name": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+ "pooling": "mean",
+ "max_len": 256,
+ "classes": [
+  "neutral",
+  "anger",
+  "happy",
+  "hopeful",
+  "sad",
+  "sarcastic",
+  "contempt",
+  "excited",
+  "surprise",
+  "sympathetic",
+  "disgust",
+  "fear"
+ ],
+ "hidden": 512,
+ "dropout": 0.3,
+ "test_macro_f1": 0.15313399572418826
+}
