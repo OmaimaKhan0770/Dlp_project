@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from emotion_core import EmotionModel, InputError, validate, emotion_shares, fmt_time
 
-MODEL_PATH = os.path.join(os.path.dirname(__file__), 'model', 'emotion_model.pt')
+MODEL_PATH = os.path.join(os.path.dirname(__file__), 'emotion_model.pt')
 COLORS = {'neutral': '#a3a3a3', 'anger': '#257de0', 'happy': '#f47230', 'hopeful': '#00b894', 'sad': '#f2a600',
           'sarcastic': '#ee7fac', 'contempt': '#008a17', 'excited': '#6a4ce2', 'surprise': '#ec4647',
           'sympathetic': '#1757ac', 'disgust': '#9c5b00', 'fear': '#7a1d6b'}
