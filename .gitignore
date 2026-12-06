@@ -1,0 +1,6 @@
+# never commit project data (data-use rule): only code + trained weights live in this repo
+*.csv
+*.mp3
+*.wav
+data/
+__pycache__/
